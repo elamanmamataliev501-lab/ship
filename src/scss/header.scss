@@ -1,0 +1,55 @@
+.header {
+    width: 100%;
+    position: fixed;
+}
+
+.header-nav {
+    width: 1297px;
+    margin: 0 auto;
+}
+
+.header-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 25px 0;
+    border-bottom: 1px solid gainsboro;
+}
+
+.header-head__logo {}
+
+.header-head__connect {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.header-head__link {
+    color: #ffffff;
+    font-size: 14px;
+    font-family: HelveticaNeueCyr;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.header-head__seatch {}
+
+.header-ul {
+    padding: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    list-style-type: none;
+}
+
+.header-ul__li {
+}
+
+.header-ul__li-link {
+    color: #ffffff;
+    font-size: 14px;
+    font-family: HelveticaNeueCyr;
+    font-weight: 700;
+    text-decoration: none;
+
+}

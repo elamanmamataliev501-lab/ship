@@ -1,0 +1,89 @@
+.public {
+  padding: 150px 0 205px;
+}
+
+.public-head {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+}
+
+.public-head__title {
+  color: #333333;
+  font-size: 36px;
+  font-family: HelveticaNeueCyr;
+  letter-spacing: 5px;
+}
+
+.public-head__link {
+  color: #133d8d;
+  font-size: 18px;
+  font-family: HelveticaNeueCyr;
+  font-weight: 700 !important;
+  text-decoration: none;
+}
+
+.public-blocks {
+  margin-top: 100px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 24px;
+}
+
+.public-block {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  gap: 30px;
+}
+
+.public-block__datas {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-align: start;
+      -ms-flex-align: start;
+          align-items: flex-start;
+  gap: 20px;
+}
+
+.public-block__date {
+  color: #333333;
+  text-align: left;
+  vertical-align: text-top;
+  font-size: 14px;
+  font-family: HelveticaNeueCyr;
+}
+
+.public-block__text {
+  color: #333333;
+  text-align: left;
+  vertical-align: text-top;
+  font-size: 16px;
+  font-family: HelveticaNeueCyr;
+  font-weight: 700;
+}
+
+.public-block__link {
+  color: #133d8d;
+  text-align: left;
+  vertical-align: text-top;
+  font-size: 14px;
+  font-family: HelveticaNeueCyr;
+  text-decoration: none;
+}

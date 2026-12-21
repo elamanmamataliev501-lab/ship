@@ -1,0 +1,141 @@
+.projects {
+  padding: 120px 0 150px;
+  background-color: rgba(19, 61, 141, 0.5);
+  color: #ffffff;
+  font-family: HelveticaNeueCyr, sans-serif;
+}
+
+.projects-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 80px;
+}
+
+.projects-head__title {
+  margin: 0;
+  font-size: 36px;
+  font-weight: 400;
+  text-transform: uppercase;
+}
+
+.projects-head__actions {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.projects-head__link {
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 700;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.projects-arrows {
+  display: flex;
+  gap: 15px;
+}
+
+.projects-arrows__btn {
+  width: 60px;
+  height: 60px;
+  padding: 0;
+  border: 0;
+  background-color: #133d8d;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.projects-arrows__btn img {
+  width: 16px;
+  height: 16px;
+  object-fit: contain;
+}
+
+.projects-card {
+  display: grid;
+  grid-template-columns: 55% 45%;
+  min-height: 600px;
+}
+
+.projects-photo {
+  background-image:
+    linear-gradient(to top, rgba(8, 26, 57, 0.8), transparent 55%),
+    url("../img/Rectangle\ 32.svg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 20px;
+}
+
+.projects-photo__title {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.projects-photo__text {
+  max-width: 480px;
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.projects-info {
+  padding: 60px;
+  background-color: #133d8d;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.projects-stats {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 32px 40px;
+}
+
+.projects-stat__value {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  margin: 0 0 15px;
+}
+
+.projects-stat__value strong {
+  font-size: 40px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.projects-stat__value span {
+  font-size: 14px;
+}
+
+.projects-stat__text {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.projects-info__link {
+  padding: 15px 30px;
+  border: 1px solid #ffffff;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 700;
+  text-decoration: none;
+  text-transform: uppercase;
+}

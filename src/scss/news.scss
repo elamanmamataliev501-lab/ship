@@ -1,0 +1,94 @@
+Эки сүрөттөгү кодду бириктирдим. Бул «Новости» бөлүмүнүн стили. Кодду src/scss/news.scss файлына жаз. Эгер түз эле CSS колдонуп жатсаң, ушул эле кодду src/CSS/news.css файлына жазсаң болот.
+
+.news {
+  padding: 137px 0 160px;
+}
+
+.news-titles {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.news-titles__title {
+  color: #333333;
+  font-size: 36px;
+  font-family: HelveticaNeueCyr;
+  font-weight: normal;
+}
+
+.news-titles__link {
+  color: #133d8d;
+  font-size: 18px;
+  font-family: HelveticaNeueCyr;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.news-items {
+  margin-top: 100px;
+  width: 100%;
+  display: flex;
+  gap: 24px;
+}
+
+.news-item {
+  width: 306px;
+  height: 330px;
+  padding: 25px 29px 25px 25px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-direction: column;
+}
+
+.news-item:first-child {
+  background-image: url("../img/Rectangle\ 26\ \(4\).svg");
+}
+
+.news-item:nth-child(2n) {
+  background-image: url("../img/Rectangle\ 26\ \(5\).svg");
+}
+
+.news-item:nth-child(3n) {
+  background-image: url("../img/Rectangle\ 26\ \(6\).svg");
+}
+
+.news-item:last-child {
+  background-image: url("../img/Rectangle\ 26\ \(7\).svg");
+}
+
+.news-item__data {
+  background-color: #bd0007;
+  width: 140px;
+  height: 31px;
+  color: #ffffff;
+  font-size: 13px;
+  font-family: HelveticaNeueCyr;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.news-item__texts {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 15px;
+}
+
+.news-item__texts-first {
+  color: #ffffff;
+  font-size: 16px;
+  font-family: HelveticaNeueCyr;
+  font-weight: 500;
+}
+
+.news-item__texts-second {
+  color: #ffffff;
+  text-align: left;
+  vertical-align: text-top;
+  font-size: 14px;
+  font-family: HelveticaNeueCyr;
+}
