@@ -1,0 +1,5 @@
+{
+  "framework": null,
+  "buildCommand": "mkdir -p public/src && cp index.html public/ && cp -R src/CSS src/img public/src/",
+  "outputDirectory": "public"
+}
