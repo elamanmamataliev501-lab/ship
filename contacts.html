@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./src/CSS/style.css">
+    <link rel="stylesheet" href="./src/CSS/header.css">
+    <link rel="stylesheet" href="./src/CSS/home.css">
+    <link rel="stylesheet" href="./src/CSS/news.css">
+    <link rel="stylesheet" href="./src/CSS/public.css">
+    <link rel="stylesheet" href="./src/CSS/projects.css">
+    <link rel="stylesheet" href="./src/CSS/footer.css">
+    <link rel="stylesheet" href="./src/CSS/layout.css">
+    <script defer src="./src/site.js"></script>
+    <title>Контактная информация</title>
+</head>
+
+<body class="inner">
+<header class="header">
+  <nav class="header-nav" aria-label="Главное меню">
+    <div class="header-head">
+      <a href="./index.html"><img src="./src/img/Vector (3).svg" alt="MA,m — Главная"></a>
+      <div class="header-head__connect">
+        <a href="mailto:info@lead-group.ru">info@lead-group.ru</a>
+        <a href="tel:+74951234567">+7 (495) 123-45-67</a>
+      </div>
+      <button class="search" aria-label="Поиск"><img src="./src/img/Vector (4).svg" alt=""></button>
+      <button class="menu" aria-controls="navigation" aria-expanded="false">Меню</button>
+    </div>
+    <ul class="header-ul" id="navigation">
+      <li><a href="./index.html#history">О нас</a></li>
+      <li><a href="./services.html">Флот</a></li>
+      <li><a href="./index.html#projects">Инвесторам</a></li>
+      <li><a href="./jobs.html">Карьера</a></li>
+      <li><a href="./index.html#news">Пресс-центр</a></li>
+      <li><a href="./index.html#eco">Устойчивое развитие</a></li>
+      <li><a href="./contacts.html">Контакты</a></li>
+    </ul>
+  </nav>
+</header>
+<main class="container">
+  <h1>Контактная информация</h1>
+  <nav class="crumbs" aria-label="Навигация"><a href="index.html">Главная</a><span>Контактная информация</span></nav>
+  <section class="map">
+    <iframe title="Карта города" src="https://www.openstreetmap.org/export/embed.html?bbox=37.2,55.56,38.03,55.95&amp;layer=mapnik"></iframe>
+    <div class="office">
+      <div><button aria-pressed="true">Москва</button><button aria-pressed="false">Петербург</button></div>
+      <p aria-live="polite">Покровская площадь, д. 3, к. 5, стр. 1</p>
+      <a href="tel:+74951234567">+7 (495) 123-45-67</a>
+      <a href="mailto:info@lead-group.ru">info@lead-group.ru</a>
+    </div>
+  </section>
+</main>
+<dialog aria-labelledby="heading">
+  <button class="close" aria-label="Закрыть">×</button>
+  <h2 id="heading"></h2>
+  <div class="dialog-body"></div>
+</dialog>
+<footer class="footer">
+  <div class="container">
+    <img class="footer-logo" src="./src/img/Vector (9).svg" alt="MA,m">
+
+    <div class="footer-columns">
+      <nav class="footer-menu" aria-labelledby="footer-company">
+        <h3 class="footer-menu__title" id="footer-company">О компании</h3>
+
+        <a href="services.html">Профиль компании</a>
+        <a href="index.html#history">История</a>
+        <a href="index.html#history">Совет директоров</a>
+        <a href="contacts.html">Контакты</a>
+      </nav>
+
+      <nav class="footer-menu" aria-labelledby="footer-fleet">
+        <h3 class="footer-menu__title" id="footer-fleet">Флот</h3>
+
+        <a href="services.html">Виды деятельности</a>
+        <a href="index.html#eco">Устойчивое развитие</a>
+        <a href="index.html#eco">Безопасность и качество</a>
+        <a href="index.html#environment">Защита окружающей среды</a>
+        <a href="index.html#social">Социальная ответственность</a>
+      </nav>
+
+      <nav class="footer-menu" aria-labelledby="footer-investors">
+        <h3 class="footer-menu__title" id="footer-investors">Инвесторам</h3>
+
+        <a href="index.html#projects">Акции</a>
+        <a href="index.html#public">Отчеты и результаты</a>
+        <a href="index.html#public">Раскрытие информации</a>
+        <a href="index.html#history">Корпоративное управление</a>
+        <a href="index.html#public">Аналитики</a>
+        <a href="contacts.html">Контакты для инвесторов</a>
+      </nav>
+
+      <address class="footer-contacts">
+        <p>191186, Санкт-Петербург, Невский переулок, д. 3, офис 10-25</p>
+        <p>125047, Москва, Покровская площадь, д. 3, к. 5, стр. 1</p>
+
+        <div class="footer-contacts__links">
+          <a href="tel:+74951234567">+7 (495) 123-45-67</a>
+          <a href="mailto:info@lead-group.ru">INFO@LEAD-GROUP.RU</a>
+        </div>
+      </address>
+    </div>
+  </div>
+</footer>   
+</body>
+
+</html>

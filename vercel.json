@@ -1,5 +1,5 @@
 {
   "framework": null,
-  "buildCommand": "mkdir -p public/src && cp index.html public/ && cp -R src/CSS src/img public/src/",
+  "buildCommand": "mkdir -p public/src && node --check src/site.js && cp index.html jobs.html services.html contacts.html public/ && cp -R src/site.js src/CSS src/img public/src/",
   "outputDirectory": "public"
 }

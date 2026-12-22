@@ -11,103 +11,78 @@
     <link rel="stylesheet" href="./src/CSS/public.css">
     <link rel="stylesheet" href="./src/CSS/projects.css">
     <link rel="stylesheet" href="./src/CSS/footer.css">
+    <link rel="stylesheet" href="./src/CSS/layout.css">
+    <script defer src="./src/site.js"></script>
     <title>Первый в мире ледокольный газовоз</title>
 </head>
 
 <body>
-    <header class="header">
-        <nav class="header-nav">
-            <div class="header-head">
-                <a class="header-head__logo" href="#">
-                    <img src="./src/img/Vector (3).svg" alt="">
-                </a>
-                <div class="header-head__connect">
-                    <a class="header-head__link" href="">info@lead-group.ru</a>
-                    <a class="header-head__link" href="">+7 (495) 123-45-67</a>
-                </div>
-                <a class="header-head__seatch" href="#">
-                    <img src="./src/img/Vector (4).svg" alt="">
-                </a>
-            </div>
-            <ul class="header-ul">
-                <li class="header-ul__li">
-                    <a class="header-ul__li-link">О нас</a>
-                </li>
-                <li class="header-ul__li">
-                    <a class="header-ul__li-link" href="">Фото</a>
-                </li>
-                <li class="header-ul__li">
-                    <a class="header-ul__li-link" href="">Инвесторам</a>
-                </li>
-                <li class="header-ul__li">
-                    <a class="header-ul__li-link" href="">Карьера</a>
-                </li>
-                <li class="header-ul__li">
-                    <a class="header-ul__li-link" href="">Пресс-центр</a>
-                </li>
-                <li class="header-ul__li">
-                    <a class="header-ul__li-link" href="">устойчивое развитие</a>
-                </li>
-                <li class="header-ul__li">
-                    <a class="header-ul__li-link" href="">Контакты</a>
-                </li>
-            </ul>
-        </nav>
-    </header>
+<header class="header">
+  <nav class="header-nav" aria-label="Главное меню">
+    <div class="header-head">
+      <a href="./index.html"><img src="./src/img/Vector (3).svg" alt="MA,m — Главная"></a>
+      <div class="header-head__connect">
+        <a href="mailto:info@lead-group.ru">info@lead-group.ru</a>
+        <a href="tel:+74951234567">+7 (495) 123-45-67</a>
+      </div>
+      <button class="search" aria-label="Поиск"><img src="./src/img/Vector (4).svg" alt=""></button>
+      <button class="menu" aria-controls="navigation" aria-expanded="false">Меню</button>
+    </div>
+    <ul class="header-ul" id="navigation">
+      <li><a href="./index.html#history">О нас</a></li>
+      <li><a href="./services.html">Флот</a></li>
+      <li><a href="./index.html#projects">Инвесторам</a></li>
+      <li><a href="./jobs.html">Карьера</a></li>
+      <li><a href="./index.html#news">Пресс-центр</a></li>
+      <li><a href="./index.html#eco">Устойчивое развитие</a></li>
+      <li><a href="./contacts.html">Контакты</a></li>
+    </ul>
+  </nav>
+</header>
+<main>
 
-    <main>
-
-        <section class="home">
+        <section id="home" class="home">
             <div class="container">
                 <div class="home-titles">
                     <h1 class="home-titles__title">Первый в мире ледокольный газовоз</h1>
-                    <p class="home-titles__subtitle">ET elementum penatibus lacinia eget ut amet lorem. Id lectus magna
-                        quis in. In mi vitae ultriceit.
-                    </p>
+                    <p class="home-titles__subtitle">Et elementum penatibus lacinia eget ut amet lorem. Id lectus magna quis odio in. In mi vitae ultrices et luctus eu gravida tincidunt cras. Quisque pellentesque mollis ut sed.</p>
                     <button class="home-titles__btn">
                         Подробнее
                     </button>
                 </div>
                 <div class="home-blocks">
                     <div class="home-block">
-                        <button class="home-block__btn">
+                        <button class="home-block__btn" aria-label="Предыдущий слайд">
                             <img class="home-block__icon" src="./src/img/Vector (5).svg" alt="">
                         </button>
-                        <button class="home-block__btn">
+                        <button class="home-block__btn" aria-label="Следующий слайд">
                             <img class="home-block__icon" src="./src/img/Vector (6).svg" alt="">
                         </button>
                     </div>
                     <div class="home-tanker">
-                        <h4 class="home-titles__title">Танкер-газовоз СПГ КАПИТАН ДАНИЛКИН</h4>
-                        <div class="home-tancer__static">
-                            <ul class="home-tancer__ul">
-                                <li class="home-tancer__li">
-                                    <span class="home-tancer__li-span">Грузовместимость</span>
-                                    <p class="home-tancer__li-text">172 600м3</p>
-                                </li>
-                                <li class="home-tancer__li">
-                                    <span class="home-tancer__li-span">Ледопроходимость</span>
-                                    <p class="home-tancer__li-text">Arc7</p>
-                                </li>
-                                <li class="home-tancer__li">
-                                    <span class="home-tancer__li-text">3</span>
-                                </li>
+                        <h2 class="home-tanker__title">Танкер-газовоз СПГ «Капитан Данилкин»</h2>
+                        <div class="home-tanker__static">
+                            <ul class="home-tanker__ul">
+                                <li>Грузовместимость <span>172 600 м³</span></li>
+                                <li>Ледопроходимость <span>2,1 м</span></li>
+                                <li>Ледовый класс <span>Arc7</span></li>
+                                <li>Число «Азиподов» <span>3</span></li>
                             </ul>
-                            <img class="home-tancer__static-ship" src="./src/img/Frame 61.svg" alt="">
+                            <img class="home-tanker__static-ship" src="./src/img/Frame 61.svg" alt="">
                         </div>
                     </div>
                 </div>
             </div>
         </section>
-        <section class="news">
+        <section id="news" class="news">
             <div class="container">
                 <div class="news-titles">
                     <h2 class="news-titles__title">Новости</h2>
-                    <a class="news-titles__link" href="#">Все новости</a>
+                    <a class="news-titles__link" href="#news">Все новости</a>
                 </div>
                 <div class="news-items">
                     <div class="news-item">
-                        <span class="news-item__data">29 декабря 2022 Г.</span>
+                        <span class="news-item__data">29 декабря 2022 г.</span>
                         <div class="news-item__texts">
                             <p class="news-item__texts-first">Elementum ipsum eget venenatis at rutrum aenean. Neque
                                 gravida nunc dolor tellus ac tellus. Turpis.</p>
@@ -116,7 +91,7 @@
                         </div>
                     </div>
                     <div class="news-item">
-                        <span class="news-item__data">20 декабря 2022 Г.</span>
+                        <span class="news-item__data">20 декабря 2022 г.</span>
                         <div class="news-item__texts">
                             <p class="news-item__texts-first">Volutpat vehicula scelerisque consectetur nullam nunc vel.
                                 Sagittis enim feugiat maecenas.</p>
@@ -125,7 +100,7 @@
                         </div>
                     </div>
                     <div class="news-item">
-                        <span class="news-item__data">14 декабря 2022 Г.</span>
+                        <span class="news-item__data">14 декабря 2022 г.</span>
                         <div class="news-item__texts">
                             <p class="news-item__texts-first">Etiam donec fames sed nunc senectus ut eget. Nibh felis
                                 eget.</p>
@@ -134,7 +109,7 @@
                         </div>
                     </div>
                     <div class="news-item">
-                        <span class="news-item__data">29 декабря 2022 Г.</span>
+                        <span class="news-item__data">29 декабря 2022 г.</span>
                         <div class="news-item__texts">
                             <p class="news-item__texts-first">Amet volutpat urna vitae vitae. Varius accumsan mattis
                                 egestas sagittis arcu libero. Sit at.</p>
@@ -145,66 +120,91 @@
                 </div>
             </div>
         </section>
-        <section class="public">
+        <section class="history" id="history">
+  <div class="container">
+    <h2>История компании</h2>
+    <div class="history-grid">
+      <div class="story">
+        <p>Congue vel ac parturient placerat vel lectus. Turpis in interdum feugiat enim purus venenatis ornare aliquam nunc. Commodo id ac amet purus tortor suscipit congue facilisis. Tempus bibendum viverra est vel. Ullamcorper dignissim donec feugiat porta. Interdum non porttitor ultrices feugiat sit nulla ullamcorper nibh amet. Imperdiet risus gravida tempus suspendisse nulla aliquam est. Sed quis in maecenas vestibulum neque malesuada scelerisque mauris. Pharetra ipsum sapien vestibulum fames. Nisl phasellus pellentesque quam risus non orci.</p>
+        <p>Risus magna mauris massa gravida turpis vestibulum vulputate libero scelerisque. Proin sed quam amet pellentesque rhoncus semper aenean ultrices gravida. Tristique scelerisque lorem sed eget integer sed sed. Leo donec mi sagittis ac adipiscing diam felis quisque diam. Auctor sed vulputate odio non velit amet. At justo porta gravida elementum mi. Neque tellus tellus sit etiam volutpat aliquam tincidunt semper. Nibh lobortis commodo sapien sollicitudin sagittis. Turpis erat amet volutpat urna quis felis. Lorem mi amet dolor dictum. Facilisis dignissim mauris tristique adipiscing molestie eget consectetur nec non. Id elementum nibh faucibus enim pharetra faucibus ultrices neque magnis. At cursus accumsan blandit tellus nisi tincidunt sit. Lacus mattis mattis nunc tincidunt vitae et.</p>
+        <p>Orci augue morbi bibendum ac viverra diam a fermentum. Massa eget porttitor tellus aliquam quisque turpis at nunc. Ut tortor quam urna suscipit. Dictumst neque tincidunt malesuada facilisi cras urna. In nunc sed ultrices eu parturient aliquam. Non lorem facilisis tincidunt est aliquam hac diam. Suspendisse viverra eleifend leo facilisis in. Id purus arcu cursus id. Pretium semper id sit arcu id adipiscing. Neque.</p>
+      </div>
+      <div class="timeline">
+        <svg viewBox="0 0 640 430" role="img" aria-label="История компании с 2019 по 2022 год" fill="white">
+          <path d="M16 403Q50 308 182 308T346 214T456 120Q622 120 622 26" stroke="white" fill="none" stroke-dasharray="2 2"/>
+          <path d="M177 303h10v10h-10zM341 209h10v10h-10zM451 115h10v10h-10z"/>
+          <rect x="2" y="389" width="28" height="28" fill="#bd0007" stroke="white"/>
+          <path d="M11 398h10v10H11zM607 11h30v30h-30z"/><rect x="617" y="21" width="10" height="10" fill="#133d8d"/>
+          <text x="46" y="411">2019</text><text x="152" y="347">2020</text><text x="361" y="222">2021</text><text x="426" y="159">2022</text><text x="535" y="18">2022</text>
+        </svg>
+        <ul><li>Etiam hendrerit aliquam mattis mauris at orci.</li>
+          <li>Risus integer ultrices tincidunt massa.</li>
+          <li>Scelerisque lorem semper facilisi auctor metus eros in. Feugiat.</li>
+          <li>Nec id diam varius laoreet volutpat arcu tempus.</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="public" class="public">
   <div class="container">
     <div class="public-head">
       <h2 class="public-head__title">Публикации</h2>
-      <a class="public-head__link" href="">Все публикации</a>
+      <a class="public-head__link" href="#public">Все публикации</a>
     </div>
 
     <div class="public-blocks">
       <div class="public-block">
         <img class="public-block__img" src="./src/img/Rectangle 30.svg" alt="">
         <div class="public-block__datas">
-          <span class="public-block__date">6 сентября 2022 Г.</span>
+          <span class="public-block__date">6 сентября 2022 г.</span>
           <h3 class="public-block__text">1. NIBH LACINIA VENENATIS BIBENDUM EGET FERMENTUM SEMPER AMET. SED EU QUIS SED ERAT ALIQUAM ELEMENTUM NEC. PELLENTESQUE FRINGILLA NUNC.
 
 </h3>
-          <a class="public-block__link" href="#">Et blandit volutpat sed ullamcorper massa.</a>
+          <a class="public-block__link" href="#public">Et blandit volutpat sed ullamcorper massa.</a>
         </div>
       </div>
 
       <div class="public-block">
         <img class="public-block__img" src="./src/img/Rectangle 30 (6).svg" alt="">
         <div class="public-block__datas">
-          <span class="public-block__date">6 сентября 2022 Г.</span>
+          <span class="public-block__date">6 сентября 2022 г.</span>
           <h3 class="public-block__text">2. MATTIS SEM HABITANT NON VITAE SCELERISQUE. SAGITTIS ELEIFEND ID CONVALLIS POSUERE FEUGIAT NIBH SED RISUS ET. ID ALIQUAM ENIM UT AC NUNC PORTTITOR.
 
 </h3>
-          <a class="public-block__link" href="#">Sollicitudin aliquet lorem sed varius a eget quis.</a>
+          <a class="public-block__link" href="#public">Sollicitudin aliquet lorem sed varius a eget quis.</a>
         </div>
       </div>
 
       <div class="public-block">
         <img class="public-block__img" src="./src/img/Rectangle 30 (7).svg" alt="">
         <div class="public-block__datas">
-          <span class="public-block__date">5 сентября 2022 Г.</span>
+          <span class="public-block__date">5 сентября 2022 г.</span>
           <h3 class="public-block__text">3. SIT QUIS NON FACILISIS POSUERE. NEC SIT AUCTOR NIBH INTEGER LACUS. POSUERE VEL AMET QUAM EGESTAS PULVINAR DICTUM NUNC TELLUS VITAE. NON AMET LACUS.
 
 </h3>
-          <a class="public-block__link" href="#">In nulla non mattis facilisi sapien. In sodales.</a>
+          <a class="public-block__link" href="#public">In nulla non mattis facilisi sapien. In sodales.</a>
         </div>
       </div>
 
       <div class="public-block">
         <img class="public-block__img" src="./src/img/Rectangle 30 (3).svg" alt="">
         <div class="public-block__datas">
-          <span class="public-block__date">6 сентября 2022 Г.</span>
+          <span class="public-block__date">6 сентября 2022 г.</span>
           <h3 class="public-block__text">4. LOBORTIS VITAE IN TELLUS AC FAMES AMET. MAGNA ET IN NUNC SUSPENDISSE EGET. MASSA ULTRICES VELIT TURPIS ORCI NON GRAVIDA PRAESENT IN NIBH QUIS.</h3>
-          <a class="public-block__link" href="#">Sagittis consequat placerat egestas nunc.</a>
+          <a class="public-block__link" href="#public">Sagittis consequat placerat egestas nunc.</a>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<section class="projects">
+<section id="projects" class="projects">
   <div class="container">
     <div class="projects-head">
       <h2 class="projects-head__title">Проекты</h2>
 
       <div class="projects-head__actions">
-        <a class="projects-head__link" href="#">Все проекты</a>
+        <a class="projects-head__link" href="#projects">Все проекты</a>
 
         <div class="projects-arrows">
           <button class="projects-arrows__btn" type="button" aria-label="Предыдущий проект">
@@ -263,49 +263,37 @@
           </div>
         </div>
 
-        <a class="projects-info__link" href="#">Подробнее</a>
+        <a class="projects-info__link" href="#projects">Подробнее</a>
       </div>
     </div>
   </div>
 </section>
-<Section class="eco">
-<div class="container eco-container">
-<div class="eco-blocks">
-<div class="eco-block">
-<span class="eco-block__span">  устойчивое развитие</span>
-<h3 class="eco-block__title">Безопастность и качество  </h3>
-<ul class="eco-block__ul">
-
-<li class="eco-block__li">
-
-</li>
-<li class="eco-block__li">
-
-</li>
-<li class="eco-block__li">
-
-</li>
-
-<li class="eco-block__li">
-
-</li>
-</ul>
-</div>
-
-
-</div>
-</div>
-<div class="eco-button">
-
-</div>
-</div>
-</Section>
-    </main>
-
-
-</div>
-    </section>
- <footer class="footer">
+<section class="eco" id="eco">
+  <div class="container eco-container">
+    <button class="projects-arrows__btn" aria-label="Предыдущая тема"><img src="./src/img/Vector (7).svg" alt=""></button>
+    <div class="eco-blocks" aria-live="polite">
+      <div class="eco-block">
+        <span>Устойчивое развитие</span>
+        <h2>Безопасность и качество</h2>
+        <ul>
+          <li>Tincidunt fames porta pretium congue orci cursus. Ut nisl ultrices elit euismod tincidunt. Vitae accumsan tellus lectus viverra id scelerisque. Pellentesque viverra in nibh a gravida vulputate mauris. Proin nibh fusce faucibus a est sit sit in.</li>
+          <li>Lobortis imperdiet adipiscing commodo ipsum vulputate in at nibh. Diam velit neque nisl pellentesque nunc. Elementum lacus commodo eu sed id massa scelerisque.</li>
+          <li>Lacinia nunc sagittis arcu lobortis sed arcu suspendisse imperdiet nunc. Eu nunc tempor ultrices sollicitudin orci diam.</li>
+          <li>Quisque hac molestie mauris nunc mus nunc. Consequat sed ac integer sed nunc ut curabitur tincidunt. Urna eget sed at tristique in scelerisque cras.</li>
+        </ul>
+      </div>
+      <img src="./src/img/Rectangle 30 (7).svg" alt="Танкер у причала">
+    </div>
+    <button class="projects-arrows__btn" aria-label="Следующая тема"><img src="./src/img/Vector (8).svg" alt=""></button>
+  </div>
+</section>
+</main>
+<dialog aria-labelledby="heading">
+  <button class="close" aria-label="Закрыть">×</button>
+  <h2 id="heading"></h2>
+  <div class="dialog-body"></div>
+</dialog>
+<footer class="footer">
   <div class="container">
     <img class="footer-logo" src="./src/img/Vector (9).svg" alt="MA,m">
 
@@ -313,31 +301,31 @@
       <nav class="footer-menu" aria-labelledby="footer-company">
         <h3 class="footer-menu__title" id="footer-company">О компании</h3>
 
-        <a href="#">Профиль компании</a>
-        <a href="#">История</a>
-        <a href="#">Совет директоров</a>
-        <a href="#">Контакты</a>
+        <a href="services.html">Профиль компании</a>
+        <a href="index.html#history">История</a>
+        <a href="index.html#history">Совет директоров</a>
+        <a href="contacts.html">Контакты</a>
       </nav>
 
       <nav class="footer-menu" aria-labelledby="footer-fleet">
         <h3 class="footer-menu__title" id="footer-fleet">Флот</h3>
 
-        <a href="#">Виды деятельности</a>
-        <a href="#">Устойчивое развитие</a>
-        <a href="#">Безопасность и качество</a>
-        <a href="#">Защита окружающей среды</a>
-        <a href="#">Социальная ответственность</a>
+        <a href="services.html">Виды деятельности</a>
+        <a href="index.html#eco">Устойчивое развитие</a>
+        <a href="index.html#eco">Безопасность и качество</a>
+        <a href="index.html#environment">Защита окружающей среды</a>
+        <a href="index.html#social">Социальная ответственность</a>
       </nav>
 
       <nav class="footer-menu" aria-labelledby="footer-investors">
         <h3 class="footer-menu__title" id="footer-investors">Инвесторам</h3>
 
-        <a href="#">Акции</a>
-        <a href="#">Отчеты и результаты</a>
-        <a href="#">Раскрытие информации</a>
-        <a href="#">Корпоративное управление</a>
-        <a href="#">Аналитики</a>
-        <a href="#">Контакты для инвесторов</a>
+        <a href="index.html#projects">Акции</a>
+        <a href="index.html#public">Отчеты и результаты</a>
+        <a href="index.html#public">Раскрытие информации</a>
+        <a href="index.html#history">Корпоративное управление</a>
+        <a href="index.html#public">Аналитики</a>
+        <a href="contacts.html">Контакты для инвесторов</a>
       </nav>
 
       <address class="footer-contacts">
@@ -345,8 +333,8 @@
         <p>125047, Москва, Покровская площадь, д. 3, к. 5, стр. 1</p>
 
         <div class="footer-contacts__links">
-          <a href="#">+7 (495) 123-45-67</a>
-          <a href="#">INFO@LEAD-GROUP.RU</a>
+          <a href="tel:+74951234567">+7 (495) 123-45-67</a>
+          <a href="mailto:info@lead-group.ru">INFO@LEAD-GROUP.RU</a>
         </div>
       </address>
     </div>
